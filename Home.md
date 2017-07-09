@@ -13,3 +13,11 @@ the target is to provide following feature:
 4 the match condition should support regular rule.
 
 5 the match execute should on the fly on the stream.
+
+implement detail:
+
+1 use double buffer, to execute on the fly to match stream.
+
+2 the buffer should swap when needed.
+
+3 use an match pointer to record prematch.
