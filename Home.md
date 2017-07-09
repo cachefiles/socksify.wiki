@@ -20,4 +20,4 @@ implement detail:
 
 2 the buffer should swap to do more match data.
 
-3 use an match pointer to record prematch.
+3 use an match pointer to record prematch just like TCP urgent pointer handle process.
