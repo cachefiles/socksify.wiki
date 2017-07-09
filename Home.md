@@ -18,6 +18,6 @@ implement detail:
 
 1 use double buffer, to execute on the fly to match stream.
 
-2 the buffer should swap when needed.
+2 the buffer should swap to do more match data.
 
 3 use an match pointer to record prematch.
